@@ -1,0 +1,281 @@
+import type { Car, ValueProp, Testimonial } from "@/types";
+
+export const cars: Car[] = [
+  {
+    id: "1",
+    name: "2023 Tesla Model S Plaid",
+    make: "Tesla",
+    model: "Model S",
+    year: 2023,
+    bodyStyle: "Sedan",
+    price: 124990,
+    mileage: 5200,
+    transmission: "Automatic",
+    fuelType: "Electric",
+    drivetrain: "AWD",
+    image:
+      "https://images.unsplash.com/photo-1617813489478-88f0f8a1b91f?auto=format&fit=crop&w=1600&q=80",
+    location: "San Francisco, CA",
+    featured: true,
+    description: "High-performance electric sedan with tri-motor all-wheel drive, 396 miles of range, and a minimalist luxury interior.",
+    highlights: [
+      "0-60 mph in 1.99 seconds",
+      "Full Self-Driving Capability",
+      "Supercharger network access",
+    ],
+  },
+  {
+    id: "2",
+    name: "2022 BMW X5 xDrive45e",
+    make: "BMW",
+    model: "X5",
+    year: 2022,
+    bodyStyle: "SUV",
+    price: 76995,
+    mileage: 16800,
+    transmission: "Automatic",
+    fuelType: "Hybrid",
+    drivetrain: "AWD",
+    image:
+      "https://images.unsplash.com/photo-1605559424843-dc46fbc6c7bb?auto=format&fit=crop&w=1600&q=80",
+    location: "Seattle, WA",
+    featured: true,
+    description: "Luxury plug-in hybrid SUV combining electric efficiency with BMW's signature driving dynamics and comfort.",
+    highlights: [
+      "31 miles electric range",
+      "Panoramic Sky Lounge LED roof",
+      "Live Cockpit Professional",
+    ],
+  },
+  {
+    id: "3",
+    name: "2021 Ford F-150 Lariat",
+    make: "Ford",
+    model: "F-150",
+    year: 2021,
+    bodyStyle: "Truck",
+    price: 54900,
+    mileage: 24300,
+    transmission: "Automatic",
+    fuelType: "Gasoline",
+    drivetrain: "4WD",
+    image:
+      "https://images.unsplash.com/photo-1603383696018-7b07b9fda534?auto=format&fit=crop&w=1600&q=80",
+    location: "Denver, CO",
+    featured: true,
+    description: "Fully loaded pickup with 3.5L EcoBoost engine, advanced towing tech, and premium leather interior for work and play.",
+    highlights: [
+      "Max trailer tow package",
+      "12-inch touchscreen",
+      "Pro Power Onboard generator",
+    ],
+  },
+  {
+    id: "4",
+    name: "2020 Audi A6 Premium Plus",
+    make: "Audi",
+    model: "A6",
+    year: 2020,
+    bodyStyle: "Sedan",
+    price: 42950,
+    mileage: 31200,
+    transmission: "Automatic",
+    fuelType: "Gasoline",
+    drivetrain: "AWD",
+    image:
+      "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1600&q=80",
+    location: "Chicago, IL",
+    description: "Midsize luxury sedan with quattro all-wheel drive, advanced safety suite, and premium Bang & Olufsen audio system.",
+    highlights: [
+      "Virtual Cockpit",
+      "Driver Assistance Package",
+      "Wireless Apple CarPlay",
+    ],
+  },
+  {
+    id: "5",
+    name: "2019 Honda Civic Sport Touring",
+    make: "Honda",
+    model: "Civic",
+    year: 2019,
+    bodyStyle: "Hatchback",
+    price: 22995,
+    mileage: 40700,
+    transmission: "Manual",
+    fuelType: "Gasoline",
+    drivetrain: "FWD",
+    image:
+      "https://images.unsplash.com/photo-1523983388277-336a66bf9bcd?auto=format&fit=crop&w=1600&q=80",
+    location: "Austin, TX",
+    description: "Sporty hatchback with 6-speed manual transmission, adaptive cruise control, and Honda Sensing safety suite.",
+    highlights: [
+      "Heated front and rear seats",
+      "Navigation system",
+      "18-inch alloy wheels",
+    ],
+  },
+  {
+    id: "6",
+    name: "2022 Mercedes-Benz EQS 580 4MATIC",
+    make: "Mercedes-Benz",
+    model: "EQS",
+    year: 2022,
+    bodyStyle: "Sedan",
+    price: 109500,
+    mileage: 9800,
+    transmission: "Automatic",
+    fuelType: "Electric",
+    drivetrain: "AWD",
+    image:
+      "https://images.unsplash.com/photo-1620891549027-942fd005ccfe?auto=format&fit=crop&w=1600&q=80",
+    location: "Los Angeles, CA",
+    description: "Flagship electric luxury sedan featuring Hyperscreen display, air suspension, and rear-axle steering for effortless cruising.",
+    highlights: [
+      "340 miles EPA range",
+      "MBUX Hyperscreen",
+      "Burmester 3D sound",
+    ],
+  },
+  {
+    id: "7",
+    name: "2021 Subaru Outback Wilderness",
+    make: "Subaru",
+    model: "Outback",
+    year: 2021,
+    bodyStyle: "Wagon",
+    price: 36950,
+    mileage: 28500,
+    transmission: "Automatic",
+    fuelType: "Gasoline",
+    drivetrain: "AWD",
+    image:
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80",
+    location: "Portland, OR",
+    description: "Adventure-ready crossover with lifted suspension, all-terrain tires, and upgraded X-MODE for confident off-road excursions.",
+    highlights: [
+      "9.5-inch ground clearance",
+      "Water-resistant interior",
+      "Standard EyeSight driver assist",
+    ],
+  },
+  {
+    id: "8",
+    name: "2020 Toyota RAV4 Prime XSE",
+    make: "Toyota",
+    model: "RAV4",
+    year: 2020,
+    bodyStyle: "SUV",
+    price: 41995,
+    mileage: 23800,
+    transmission: "Automatic",
+    fuelType: "Hybrid",
+    drivetrain: "AWD",
+    image:
+      "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1600&q=80",
+    location: "Boston, MA",
+    description: "Plug-in hybrid SUV with 302 combined horsepower, 42-mile EV range, and sporty two-tone exterior styling.",
+    highlights: [
+      "Premium audio with JBL",
+      "12.3-inch multimedia display",
+      "Hands-free power liftgate",
+    ],
+  },
+  {
+    id: "9",
+    name: "2018 Porsche 911 Carrera T",
+    make: "Porsche",
+    model: "911",
+    year: 2018,
+    bodyStyle: "Coupe",
+    price: 97900,
+    mileage: 19500,
+    transmission: "Manual",
+    fuelType: "Gasoline",
+    drivetrain: "RWD",
+    image:
+      "https://images.unsplash.com/photo-1523987409924-7c1e0b9e1d5f?auto=format&fit=crop&w=1600&q=80",
+    location: "Miami, FL",
+    description: "Driver-focused 911 with lightweight package, sport chrono, and PASM sport suspension for purist thrills.",
+    highlights: [
+      "Sport exhaust system",
+      "Lightweight glass",
+      "Rear-axle steering",
+    ],
+  },
+  {
+    id: "10",
+    name: "2023 Rivian R1T Adventure",
+    make: "Rivian",
+    model: "R1T",
+    year: 2023,
+    bodyStyle: "Truck",
+    price: 89900,
+    mileage: 6100,
+    transmission: "Automatic",
+    fuelType: "Electric",
+    drivetrain: "AWD",
+    image:
+      "https://images.unsplash.com/photo-1661961110295-06f4037f4f73?auto=format&fit=crop&w=1600&q=80",
+    location: "Salt Lake City, UT",
+    description: "Electric adventure truck with quad motors, gear tunnel storage, and adjustable air suspension for any terrain.",
+    highlights: [
+      "314 miles range",
+      "Camp kitchen prep",
+      "Driver+ assist",
+    ],
+  },
+];
+
+export const testimonials: Testimonial[] = [
+  {
+    id: "t1",
+    name: "Jordan Blake",
+    role: "Model S Owner",
+    quote:
+      "The team made upgrading to our dream EV effortless. Transparent pricing and a concierge experience from start to finish.",
+    image:
+      "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: "t2",
+    name: "Priya Patel",
+    role: "Adventure Seeker",
+    quote:
+      "We found the perfect family SUV with the features we wanted. The digital showroom and remote test drive scheduling were so convenient.",
+    image:
+      "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=80",
+  },
+  {
+    id: "t3",
+    name: "Marcus Lee",
+    role: "Small Business Owner",
+    quote:
+      "Their financing experts structured a plan that worked for our business. The truck has been a reliable partner for our operations.",
+    image:
+      "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80",
+  },
+];
+
+export const valueProps: ValueProp[] = [
+  {
+    id: "vp1",
+    title: "Personalized Expertise",
+    description:
+      "Certified specialists guide you through custom recommendations, transparent trade valuations, and tailored financing options.",
+    icon: "sparkles",
+  },
+  {
+    id: "vp2",
+    title: "360° Digital Showroom",
+    description:
+      "Explore vehicles with immersive 4K tours, real-time availability, and instant purchase-ready documentation.",
+    icon: "globe",
+  },
+  {
+    id: "vp3",
+    title: "Lifetime Support",
+    description:
+      "From scheduled maintenance to software updates, our nationwide service network keeps you moving with confidence.",
+    icon: "shield",
+  },
+];
